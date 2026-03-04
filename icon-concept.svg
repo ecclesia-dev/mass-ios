@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#5C0A0A"/>
+      <stop offset="100%" stop-color="#2A0000"/>
+    </radialGradient>
+    <radialGradient id="hostGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFD700" stop-opacity="0.5"/>
+      <stop offset="60%" stop-color="#FFD700" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#FFD700" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="chaliceGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFD700"/>
+      <stop offset="50%" stop-color="#D4A017"/>
+      <stop offset="100%" stop-color="#B8860B"/>
+    </linearGradient>
+    <linearGradient id="chaliceCup" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFD700"/>
+      <stop offset="100%" stop-color="#D4A017"/>
+    </linearGradient>
+    <linearGradient id="archGold" x1="0" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#FFD700"/>
+      <stop offset="50%" stop-color="#D4A017"/>
+      <stop offset="100%" stop-color="#B8860B"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+
+  <!-- Gothic arch frame -->
+  <g fill="none" stroke="url(#archGold)" stroke-width="6">
+    <!-- Outer arch -->
+    <path d="M200,850 L200,380 Q200,150 512,100 Q824,150 824,380 L824,850"/>
+    <!-- Inner arch -->
+    <path d="M230,840 L230,390 Q230,180 512,135 Q794,180 794,390 L794,840" stroke-width="3" opacity="0.6"/>
+  </g>
+
+  <!-- Trefoil finial at apex -->
+  <g transform="translate(512, 88)" fill="#D4A017">
+    <circle cx="0" cy="-18" r="10"/>
+    <circle cx="-12" cy="-4" r="10"/>
+    <circle cx="12" cy="-4" r="10"/>
+    <polygon points="0,-28 -4,-8 4,-8" fill="#D4A017"/>
+  </g>
+
+  <!-- Column capitals (Romanesque) -->
+  <g fill="#D4A017" opacity="0.7">
+    <!-- Left capital -->
+    <rect x="186" y="370" width="28" height="10" rx="2"/>
+    <rect x="190" y="380" width="20" height="6"/>
+    <!-- Right capital -->
+    <rect x="810" y="370" width="28" height="10" rx="2"/>
+    <rect x="814" y="380" width="20" height="6"/>
+  </g>
+
+  <!-- Altar -->
+  <rect x="260" y="680" width="504" height="170" rx="4" fill="#8B0000" stroke="#6B0000" stroke-width="2"/>
+  <!-- Altar cloth cross -->
+  <g transform="translate(512, 765)" fill="#D4A017" opacity="0.6">
+    <rect x="-3" y="-25" width="6" height="50"/>
+    <rect x="-15" y="-12" width="30" height="6"/>
+  </g>
+  <!-- Altar top (mensa) -->
+  <rect x="250" y="670" width="524" height="18" rx="3" fill="#A04040" stroke="#8B0000" stroke-width="1"/>
+
+  <!-- Candlesticks -->
+  <!-- Left candle -->
+  <g transform="translate(340, 660)">
+    <rect x="-3" y="-80" width="6" height="80" fill="#D4A017"/>
+    <rect x="-10" y="0" width="20" height="6" rx="2" fill="#B8860B"/>
+    <rect x="-7" y="-6" width="14" height="6" rx="1" fill="#D4A017"/>
+    <!-- Flame -->
+    <ellipse cx="0" cy="-90" rx="5" ry="12" fill="#FFE4B5" opacity="0.9"/>
+    <ellipse cx="0" cy="-92" rx="3" ry="7" fill="#FFF8E0"/>
+  </g>
+  <!-- Right candle -->
+  <g transform="translate(684, 660)">
+    <rect x="-3" y="-80" width="6" height="80" fill="#D4A017"/>
+    <rect x="-10" y="0" width="20" height="6" rx="2" fill="#B8860B"/>
+    <rect x="-7" y="-6" width="14" height="6" rx="1" fill="#D4A017"/>
+    <!-- Flame -->
+    <ellipse cx="0" cy="-90" rx="5" ry="12" fill="#FFE4B5" opacity="0.9"/>
+    <ellipse cx="0" cy="-92" rx="3" ry="7" fill="#FFF8E0"/>
+  </g>
+
+  <!-- Chalice -->
+  <g transform="translate(512, 580)">
+    <!-- Base (hexagonal simplified as wide rect) -->
+    <path d="M-45,80 L-50,90 L50,90 L45,80 Z" fill="url(#chaliceGold)" stroke="#B8860B" stroke-width="1"/>
+    <rect x="-55" y="88" width="110" height="8" rx="3" fill="#D4A017" stroke="#B8860B" stroke-width="1"/>
+
+    <!-- Stem -->
+    <rect x="-5" y="30" width="10" height="50" fill="#D4A017" stroke="#B8860B" stroke-width="1"/>
+
+    <!-- Knop (node) -->
+    <ellipse cx="0" cy="45" rx="14" ry="10" fill="#FFD700" stroke="#D4A017" stroke-width="1.5"/>
+    <!-- Knop decorations -->
+    <circle cx="-8" cy="45" r="3" fill="#B8860B" opacity="0.5"/>
+    <circle cx="8" cy="45" r="3" fill="#B8860B" opacity="0.5"/>
+    <circle cx="0" cy="38" r="3" fill="#B8860B" opacity="0.5"/>
+
+    <!-- Cup -->
+    <path d="M-50,30 Q-55,-20 -40,-40 Q-20,-55 0,-58 Q20,-55 40,-40 Q55,-20 50,30 Z" fill="url(#chaliceCup)" stroke="#B8860B" stroke-width="2"/>
+    <!-- Cup rim -->
+    <ellipse cx="0" cy="30" rx="50" ry="8" fill="#FFD700" stroke="#B8860B" stroke-width="1.5"/>
+    <!-- Cup highlight -->
+    <path d="M-30,-30 Q-20,-45 0,-48" fill="none" stroke="#FFF8E0" stroke-width="2" opacity="0.4"/>
+  </g>
+
+  <!-- Host glow -->
+  <ellipse cx="512" cy="420" rx="120" ry="120" fill="url(#hostGlow)"/>
+
+  <!-- Sunburst rays behind host -->
+  <g stroke="#FFD700" stroke-width="2" opacity="0.4">
+    <line x1="512" y1="420" x2="512" y2="280"/>
+    <line x1="512" y1="420" x2="580" y2="290"/>
+    <line x1="512" y1="420" x2="630" y2="340"/>
+    <line x1="512" y1="420" x2="650" y2="410"/>
+    <line x1="512" y1="420" x2="444" y2="290"/>
+    <line x1="512" y1="420" x2="394" y2="340"/>
+    <line x1="512" y1="420" x2="374" y2="410"/>
+    <line x1="512" y1="420" x2="640" y2="470"/>
+    <line x1="512" y1="420" x2="384" y2="470"/>
+    <line x1="512" y1="420" x2="570" y2="290"/>
+    <line x1="512" y1="420" x2="454" y2="290"/>
+  </g>
+
+  <!-- Consecrated Host -->
+  <circle cx="512" cy="420" r="55" fill="#FFF8F0" stroke="#E8E0D0" stroke-width="2"/>
+  <!-- IHS Monogram -->
+  <g transform="translate(512, 420)">
+    <text x="0" y="12" font-family="serif" font-size="42" font-weight="bold" fill="#8B0000" text-anchor="middle" letter-spacing="2">IHS</text>
+    <!-- Cross above H -->
+    <line x1="1" y1="-22" x2="1" y2="-35" stroke="#8B0000" stroke-width="3"/>
+    <line x1="-7" y1="-28" x2="9" y2="-28" stroke="#8B0000" stroke-width="3"/>
+  </g>
+</svg>
