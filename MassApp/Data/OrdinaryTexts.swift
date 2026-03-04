@@ -76,6 +76,8 @@ struct OrdinaryTexts {
                 let t = line.trimmingCharacters(in: .whitespacesAndNewlines)
                 guard !t.isEmpty else { return nil }
                 // Skip rubrics, conditional markers, references, and timing directives
+                // Exception: `!!!` prefix marks principal texts (Words of Consecration) — strip marker and keep
+                if t.hasPrefix("!!!") { return cleanLine(t.replacingOccurrences(of: "^!!!\\s*", with: "", options: .regularExpression)) }
                 if t.hasPrefix("!") || t.hasPrefix("&") || t.hasPrefix("wait") { return nil }
                 return cleanLine(t)
             }
